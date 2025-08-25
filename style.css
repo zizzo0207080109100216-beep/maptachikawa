@@ -1,0 +1,46 @@
+/* スマホ用ポップアップ */
+.leaflet-popup-content {
+  font-size: 16px !important;      /* 文字を大きく */
+  line-height: 1.5em;              /* 行間を広く */
+  text-align: center;              /* 中央揃え */
+}
+
+.leaflet-popup-content button.stamp-btn {
+  width: 80%;                      /* ボタンを大きく */
+  font-size: 16px !important;
+  padding: 12px 0;
+  margin-top: 10px;
+}
+
+.leaflet-popup-tip {
+  display: none;                   /* 三角のポップアップ先端を非表示 */
+}
+
+/* モーダルと同じ色調で統一感 */
+.leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  background: #fff3f3;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+/* スマホフル幅ポップアップ */
+@media (max-width: 600px) {
+  .leaflet-popup-content-wrapper {
+    width: 90vw !important;          /* 画面幅の90% */
+    max-width: 90vw !important;      /* 最大幅も90% */
+    padding: 15px 10px !important;
+    font-size: 18px !important;
+  }
+  .leaflet-popup-content {
+    text-align: center;
+    line-height: 1.6em;
+  }
+  .leaflet-popup-content button.stamp-btn {
+    width: 100% !important;          /* ボタンを横幅いっぱいに */
+    font-size: 18px !important;
+    padding: 14px 0 !important;
+    margin-top: 12px;
+  }
+  .leaflet-popup-tip {
+    display: none;                   /* 三角は非表示 */
+  }
+}
